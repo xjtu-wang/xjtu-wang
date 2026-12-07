@@ -1,8 +1,8 @@
 
       <svg
         width="495"
-        height="870"
-        viewBox="0 0 495 870"
+        height="895"
+        viewBox="0 0 495 895"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
         role="img"
@@ -135,11 +135,11 @@
         class="stat"
         x="350"
         y="12.5"
-      >179 hrs 55 mins</text>
+      >185 hrs 2 mins</text>
       
     <svg width="220" x="110" y="4">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="220" height="8"></rect>
-      <svg data-testid="lang-progress" width="44.43%">
+      <svg data-testid="lang-progress" width="44.55%">
         <rect
             height="8"
             
@@ -158,11 +158,11 @@
         class="stat"
         x="350"
         y="12.5"
-      >71 hrs 4 mins</text>
+      >71 hrs 57 mins</text>
       
     <svg width="220" x="110" y="4">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="220" height="8"></rect>
-      <svg data-testid="lang-progress" width="17.55%">
+      <svg data-testid="lang-progress" width="17.32%">
         <rect
             height="8"
             
@@ -181,11 +181,11 @@
         class="stat"
         x="350"
         y="12.5"
-      >32 hrs 9 mins</text>
+      >33 hrs 9 mins</text>
       
     <svg width="220" x="110" y="4">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="220" height="8"></rect>
-      <svg data-testid="lang-progress" width="7.94%">
+      <svg data-testid="lang-progress" width="7.98%">
         <rect
             height="8"
             
@@ -208,7 +208,7 @@
       
     <svg width="220" x="110" y="4">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="220" height="8"></rect>
-      <svg data-testid="lang-progress" width="7.52%">
+      <svg data-testid="lang-progress" width="7.33%">
         <rect
             height="8"
             
@@ -231,7 +231,7 @@
       
     <svg width="220" x="110" y="4">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="220" height="8"></rect>
-      <svg data-testid="lang-progress" width="5.33%">
+      <svg data-testid="lang-progress" width="5.2%">
         <rect
             height="8"
             
@@ -254,7 +254,7 @@
       
     <svg width="220" x="110" y="4">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="220" height="8"></rect>
-      <svg data-testid="lang-progress" width="3.37%">
+      <svg data-testid="lang-progress" width="3.29%">
         <rect
             height="8"
             
@@ -268,16 +268,16 @@
     </g>
   </g><g transform="translate(0, 150)">
     <g class="stagger" style="animation-delay: 1350ms" transform="translate(25, 0)">
-      <text class="stat bold" y="12.5" data-testid="JavaScript">JavaScript:</text>
+      <text class="stat bold" y="12.5" data-testid="JSON">JSON:</text>
       <text
         class="stat"
         x="350"
         y="12.5"
-      >9 hrs 39 mins</text>
+      >10 hrs 33 mins</text>
       
     <svg width="220" x="110" y="4">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="220" height="8"></rect>
-      <svg data-testid="lang-progress" width="2.39%">
+      <svg data-testid="lang-progress" width="2.54%">
         <rect
             height="8"
             
@@ -291,7 +291,7 @@
     </g>
   </g><g transform="translate(0, 175)">
     <g class="stagger" style="animation-delay: 1500ms" transform="translate(25, 0)">
-      <text class="stat bold" y="12.5" data-testid="JSON">JSON:</text>
+      <text class="stat bold" y="12.5" data-testid="JavaScript">JavaScript:</text>
       <text
         class="stat"
         x="350"
@@ -300,7 +300,7 @@
       
     <svg width="220" x="110" y="4">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="220" height="8"></rect>
-      <svg data-testid="lang-progress" width="2.38%">
+      <svg data-testid="lang-progress" width="2.33%">
         <rect
             height="8"
             
@@ -342,7 +342,7 @@
         class="stat"
         x="350"
         y="12.5"
-      >5 hrs 3 mins</text>
+      >5 hrs 24 mins</text>
       
     <svg width="220" x="110" y="4">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="220" height="8"></rect>
@@ -365,7 +365,7 @@
         class="stat"
         x="350"
         y="12.5"
-      >4 hrs 54 mins</text>
+      >5 hrs 4 mins</text>
       
     <svg width="220" x="110" y="4">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="220" height="8"></rect>
@@ -383,12 +383,12 @@
     </g>
   </g><g transform="translate(0, 275)">
     <g class="stagger" style="animation-delay: 2100ms" transform="translate(25, 0)">
-      <text class="stat bold" y="12.5" data-testid="CSS">CSS:</text>
+      <text class="stat bold" y="12.5" data-testid="TeX">TeX:</text>
       <text
         class="stat"
         x="350"
         y="12.5"
-      >3 hrs 8 mins</text>
+      >3 hrs 45 mins</text>
       
     <svg width="220" x="110" y="4">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="220" height="8"></rect>
@@ -406,12 +406,12 @@
     </g>
   </g><g transform="translate(0, 300)">
     <g class="stagger" style="animation-delay: 2250ms" transform="translate(25, 0)">
-      <text class="stat bold" y="12.5" data-testid="YAML">YAML:</text>
+      <text class="stat bold" y="12.5" data-testid="CSS">CSS:</text>
       <text
         class="stat"
         x="350"
         y="12.5"
-      >2 hrs 49 mins</text>
+      >3 hrs 8 mins</text>
       
     <svg width="220" x="110" y="4">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="220" height="8"></rect>
@@ -429,12 +429,12 @@
     </g>
   </g><g transform="translate(0, 325)">
     <g class="stagger" style="animation-delay: 2400ms" transform="translate(25, 0)">
-      <text class="stat bold" y="12.5" data-testid="TeX">TeX:</text>
+      <text class="stat bold" y="12.5" data-testid="YAML">YAML:</text>
       <text
         class="stat"
         x="350"
         y="12.5"
-      >2 hrs 35 mins</text>
+      >2 hrs 49 mins</text>
       
     <svg width="220" x="110" y="4">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="220" height="8"></rect>
@@ -590,12 +590,12 @@
     </g>
   </g><g transform="translate(0, 500)">
     <g class="stagger" style="animation-delay: 3450ms" transform="translate(25, 0)">
-      <text class="stat bold" y="12.5" data-testid="SSH Config">SSH Config:</text>
+      <text class="stat bold" y="12.5" data-testid="TypeScript">TypeScript:</text>
       <text
         class="stat"
         x="350"
         y="12.5"
-      >22 mins</text>
+      >28 mins</text>
       
     <svg width="220" x="110" y="4">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="220" height="8"></rect>
@@ -613,12 +613,12 @@
     </g>
   </g><g transform="translate(0, 525)">
     <g class="stagger" style="animation-delay: 3600ms" transform="translate(25, 0)">
-      <text class="stat bold" y="12.5" data-testid="Vue">Vue:</text>
+      <text class="stat bold" y="12.5" data-testid="SSH Config">SSH Config:</text>
       <text
         class="stat"
         x="350"
         y="12.5"
-      >21 mins</text>
+      >22 mins</text>
       
     <svg width="220" x="110" y="4">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="220" height="8"></rect>
@@ -636,12 +636,12 @@
     </g>
   </g><g transform="translate(0, 550)">
     <g class="stagger" style="animation-delay: 3750ms" transform="translate(25, 0)">
-      <text class="stat bold" y="12.5" data-testid="XML">XML:</text>
+      <text class="stat bold" y="12.5" data-testid="Image (png)">Image (png):</text>
       <text
         class="stat"
         x="350"
         y="12.5"
-      >20 mins</text>
+      >21 mins</text>
       
     <svg width="220" x="110" y="4">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="220" height="8"></rect>
@@ -659,12 +659,12 @@
     </g>
   </g><g transform="translate(0, 575)">
     <g class="stagger" style="animation-delay: 3900ms" transform="translate(25, 0)">
-      <text class="stat bold" y="12.5" data-testid="Makefile">Makefile:</text>
+      <text class="stat bold" y="12.5" data-testid="Vue">Vue:</text>
       <text
         class="stat"
         x="350"
         y="12.5"
-      >15 mins</text>
+      >21 mins</text>
       
     <svg width="220" x="110" y="4">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="220" height="8"></rect>
@@ -682,12 +682,12 @@
     </g>
   </g><g transform="translate(0, 600)">
     <g class="stagger" style="animation-delay: 4050ms" transform="translate(25, 0)">
-      <text class="stat bold" y="12.5" data-testid="PHP">PHP:</text>
+      <text class="stat bold" y="12.5" data-testid="XML">XML:</text>
       <text
         class="stat"
         x="350"
         y="12.5"
-      >14 mins</text>
+      >20 mins</text>
       
     <svg width="220" x="110" y="4">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="220" height="8"></rect>
@@ -705,12 +705,12 @@
     </g>
   </g><g transform="translate(0, 625)">
     <g class="stagger" style="animation-delay: 4200ms" transform="translate(25, 0)">
-      <text class="stat bold" y="12.5" data-testid="Image (svg)">Image (svg):</text>
+      <text class="stat bold" y="12.5" data-testid="Makefile">Makefile:</text>
       <text
         class="stat"
         x="350"
         y="12.5"
-      >11 mins</text>
+      >15 mins</text>
       
     <svg width="220" x="110" y="4">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="220" height="8"></rect>
@@ -728,12 +728,12 @@
     </g>
   </g><g transform="translate(0, 650)">
     <g class="stagger" style="animation-delay: 4350ms" transform="translate(25, 0)">
-      <text class="stat bold" y="12.5" data-testid="Image (png)">Image (png):</text>
+      <text class="stat bold" y="12.5" data-testid="PHP">PHP:</text>
       <text
         class="stat"
         x="350"
         y="12.5"
-      >7 mins</text>
+      >14 mins</text>
       
     <svg width="220" x="110" y="4">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="220" height="8"></rect>
@@ -751,12 +751,12 @@
     </g>
   </g><g transform="translate(0, 675)">
     <g class="stagger" style="animation-delay: 4500ms" transform="translate(25, 0)">
-      <text class="stat bold" y="12.5" data-testid="INI">INI:</text>
+      <text class="stat bold" y="12.5" data-testid="Image (svg)">Image (svg):</text>
       <text
         class="stat"
         x="350"
         y="12.5"
-      >6 mins</text>
+      >11 mins</text>
       
     <svg width="220" x="110" y="4">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="220" height="8"></rect>
@@ -774,12 +774,12 @@
     </g>
   </g><g transform="translate(0, 700)">
     <g class="stagger" style="animation-delay: 4650ms" transform="translate(25, 0)">
-      <text class="stat bold" y="12.5" data-testid="SSH Key">SSH Key:</text>
+      <text class="stat bold" y="12.5" data-testid="BibTeX">BibTeX:</text>
       <text
         class="stat"
         x="350"
         y="12.5"
-      >6 mins</text>
+      >9 mins</text>
       
     <svg width="220" x="110" y="4">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="220" height="8"></rect>
@@ -797,12 +797,12 @@
     </g>
   </g><g transform="translate(0, 725)">
     <g class="stagger" style="animation-delay: 4800ms" transform="translate(25, 0)">
-      <text class="stat bold" y="12.5" data-testid="BibTeX">BibTeX:</text>
+      <text class="stat bold" y="12.5" data-testid="INI">INI:</text>
       <text
         class="stat"
         x="350"
         y="12.5"
-      >5 mins</text>
+      >6 mins</text>
       
     <svg width="220" x="110" y="4">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="220" height="8"></rect>
@@ -820,12 +820,12 @@
     </g>
   </g><g transform="translate(0, 750)">
     <g class="stagger" style="animation-delay: 4950ms" transform="translate(25, 0)">
-      <text class="stat bold" y="12.5" data-testid="SQL">SQL:</text>
+      <text class="stat bold" y="12.5" data-testid="SSH Key">SSH Key:</text>
       <text
         class="stat"
         x="350"
         y="12.5"
-      >3 mins</text>
+      >6 mins</text>
       
     <svg width="220" x="110" y="4">
       <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="220" height="8"></rect>
@@ -843,6 +843,29 @@
     </g>
   </g><g transform="translate(0, 775)">
     <g class="stagger" style="animation-delay: 5100ms" transform="translate(25, 0)">
+      <text class="stat bold" y="12.5" data-testid="SQL">SQL:</text>
+      <text
+        class="stat"
+        x="350"
+        y="12.5"
+      >3 mins</text>
+      
+    <svg width="220" x="110" y="4">
+      <rect data-testid="progress-background" class="progress-background" rx="5" ry="5" x="0" y="0" width="220" height="8"></rect>
+      <svg data-testid="lang-progress" width="2%">
+        <rect
+            height="8"
+            
+            rx="5" ry="5" x="0" y="0"
+            class="lang-progress"
+            style="animation-delay: 5400ms;"
+        />
+      </svg>
+    </svg>
+  
+    </g>
+  </g><g transform="translate(0, 800)">
+    <g class="stagger" style="animation-delay: 5250ms" transform="translate(25, 0)">
       <text class="stat bold" y="12.5" data-testid="SCSS">SCSS:</text>
       <text
         class="stat"
@@ -858,7 +881,7 @@
             
             rx="5" ry="5" x="0" y="0"
             class="lang-progress"
-            style="animation-delay: 5400ms;"
+            style="animation-delay: 5550ms;"
         />
       </svg>
     </svg>
